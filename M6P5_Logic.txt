@@ -1,0 +1,10 @@
+M6P5 Logic
+
+START
+Input employee last name, salary, and job level.
+IF job level >= 10, set bonus rate to 25%.
+ELSE IF job level >= 5, set bonus rate to 20%.
+ELSE set bonus rate to 10%.
+Set bonus to salary × bonus rate.
+Display employee last name and bonus.
+END

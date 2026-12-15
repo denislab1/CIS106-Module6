@@ -1,0 +1,12 @@
+M6P3 Logic
+
+START
+Input principal and years to maturity.
+Set interest rate to 2% by default.
+IF principal is above 100000 AND maturity is 5 years, set rate to 6%.
+ELSE IF principal is from 50000 through 100000, inclusive:
+    IF maturity is 10 years, set rate to 5%.
+    ELSE IF maturity is 5 years, set rate to 4%.
+Set first-year interest to principal × interest rate.
+Display principal, interest rate, and first-year interest.
+END

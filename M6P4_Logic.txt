@@ -1,0 +1,11 @@
+M6P4 Logic
+
+START
+Input number of tickets.
+IF tickets >= 25, set ticket price to 50.
+ELSE IF tickets >= 10, set ticket price to 60.
+ELSE IF tickets >= 5, set ticket price to 70.
+ELSE set ticket price to 75.
+Set total cost to tickets × ticket price.
+Display number of tickets, ticket price, and total cost.
+END

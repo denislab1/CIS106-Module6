@@ -1,0 +1,11 @@
+M6P2 Logic
+
+START
+Input part number as text and quantity as an integer.
+IF part number is "10" OR "55", set unit cost to 1.
+ELSE IF part number is "99", set unit cost to 2.
+ELSE IF part number is "80" OR "70", set unit cost to 3.
+ELSE set unit cost to 5.
+Set total cost to quantity × unit cost.
+Display part number, unit cost, and total cost.
+END

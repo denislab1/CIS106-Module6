@@ -1,0 +1,12 @@
+M6P1 Logic
+
+START
+Input quantity.
+IF quantity > 10000, set unit price to 10.
+ELSE IF quantity >= 5000, set unit price to 20.
+ELSE set unit price to 30.
+Set extended price to quantity × unit price.
+Set tax to extended price × 0.07.
+Set total to extended price + tax.
+Display extended price, tax, and total.
+END
